@@ -49,7 +49,7 @@ Write a real `alt` text that describes what is in the photo.
 ## Truth rules (keep these when editing)
 
 - Every number must be one you can defend in an interview. Keep `~` where a number is approximate.
-- The bazaar figure is **revenue**, never "profit".
+- The bazaar figure is **net profit of IDR 12,379,000** (confirmed by Raditya, Dec 2026). Round it as IDR 12.4M or 12.38 million, never higher.
 - Bustami Zainudin is a **DPD RI member**, not a "Senator".
 - KPPI work stays at summary level: no case names, products, companies, or findings.
 - Never add a phone number anywhere on the site, the code, or the CV PDF.
