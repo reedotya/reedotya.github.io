@@ -10,13 +10,13 @@ index.html             ← ALL text content lives here
 assets/css/style.css   ← design (colors, fonts, layout)
 assets/js/main.js      ← interaction only (theme, menu, filters, copy email)
 assets/cv/             ← public CV PDF (no phone number)
-assets/img/            ← event photos
+assets/img/            ← event photos, one folder per division and term (used by the Gallery)
 .nojekyll              ← tells GitHub Pages to serve files as-is
 ```
 
 ## How to edit content
 
-All text is in `index.html`, in clearly commented blocks (`01 · HERO + ABOUT`, `02 · EXPERIENCE & PROJECTS`, `03 · SKILLS`, `04 · CONTACT`).
+All text is in `index.html`, in clearly commented blocks (`01 · HERO + ABOUT`, `02 · EXPERIENCE & PROJECTS`, `03 · GALLERY`, `04 · SKILLS`, `05 · CONTACT`).
 You can edit text directly on GitHub: open the file → pencil icon → edit → **Commit changes**. The live site updates within a few minutes.
 
 **Cards.** Each card is one `<article class="card">`. The order in the file is the order on the page.
@@ -45,6 +45,14 @@ You can edit text directly on GitHub: open the file → pencil icon → edit →
 ```
 
 Write a real `alt` text that describes what is in the photo.
+
+## How to add a photo to the Gallery
+
+1. Upload the image to the right folder, e.g. `assets/img/erbd-2025/` (JPG, max ~1600px, under ~250 KB).
+2. In `index.html`, inside `03 · GALLERY`, copy one `<li class="gallery-item">` block and change `src`, `href`, `alt`, `width`, `height` and the caption.
+3. For posters and mockups, use `class="gallery-item gallery-item--contain"` so they are not cropped.
+
+Captions name the program only (e.g. "HIAS RASA"). Do not write that you led a program unless you did. Never upload photos that show phone numbers, chat screenshots, or brand logos you are not allowed to use.
 
 ## Truth rules (keep these when editing)
 
