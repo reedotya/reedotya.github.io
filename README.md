@@ -11,7 +11,7 @@ assets/css/style.css      ← design: tokens (colors, type, motion) at the top, 
 assets/js/main.js         ← interaction only (theme, menu, reveals, figures, photo viewer, copy email)
 assets/fonts/             ← self-hosted fonts (Newsreader, Instrument Sans, IBM Plex Mono; OFL)
 assets/cv/                ← public CV PDF (no phone number)
-assets/img/               ← event photos, one folder per division and term; og-card.jpg = link preview image
+assets/img/               ← photos by folder (dpm-2025, kppi-2024, ir-league-2024, erbd-2025, sar-2025, erbd-2023-2024), each with a thumbs/ copy; og-card.jpg = link preview image
 tools/build_gallery.py    ← regenerates the Gallery markup from one list (optional helper)
 robots.txt, sitemap.xml   ← search engine basics
 .nojekyll                 ← tells GitHub Pages to serve files as-is
