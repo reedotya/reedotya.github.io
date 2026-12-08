@@ -58,4 +58,5 @@ Captions name the program only (e.g. "HIAS RASA"). Do not write that you led a p
 - The bazaar figure is **net profit of IDR 12,379,000** (confirmed by Raditya, Dec 2026). Round it as IDR 12.4M or 12.38 million, never higher.
 - Bustami Zainudin is a **DPD RI member**, not a "Senator".
 - KPPI work stays at summary level: no case names, products, companies, or findings.
-- Never add a phone number anywhere on the site, the code, or the CV PDF.
+- Phone number: only inside the WhatsApp link in `06 · CONTACT` (added at Raditya's request, Dec 2026). Do not show it as text anywhere else, and keep it out of the public CV PDF.
+- Excel level is **intermediate** (confirmed by Raditya, Dec 2026).
