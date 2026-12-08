@@ -14,14 +14,14 @@ from PIL import Image
 ROOT = sys.argv[1]
 GROUPS = [
   ("ls", "Legislative School", "DPM FISIP · Universitas Lampung", "dpm-2025", [
-    ("legislative-school-group", "Legislative School · speakers, committee and participants", "Speakers holding plaques of appreciation with the committee and participants of the Legislative School at FISIP Universitas Lampung", ""),
-    ("legislative-school-plaque", "Legislative School · plaque for a speaker", "Raditya, in the red DPM FISIP shirt, presenting a plaque of appreciation to a speaker in front of the committee and participants", ""),
+    ("legislative-school-group", "Legislative School · speakers, committee and participants", "Speakers, including DPD RI member Bustami Zainudin, holding plaques of appreciation with the committee and participants of the Legislative School at FISIP Universitas Lampung", ""),
+    ("legislative-school-plaque", "Legislative School · presenting a plaque to a speaker", "Raditya, in the red DPM FISIP shirt, presenting a plaque of appreciation to a speaker; DPD RI member Bustami Zainudin, in a light shirt, stands directly behind him", ""),
     ("legislative-school-podium", "Legislative School · opening session", "A student council member in a red DPM shirt speaking at the podium, with the speakers seated at the panel table", ""),
-    ("legislative-school-handover", "Legislative School", "A committee member in a red DPM shirt handing a goodie bag to a participant in front of the Legislative School screen", ""),
+    ("legislative-school-handover", "Legislative School · handing over a goodie bag", "Raditya, in the red DPM shirt, handing a goodie bag to a participant in front of the Legislative School screen", ""),
     ("commission-4-team", "Commission 4 · DPM FISIP", "Raditya with members of Commission 4 in front of the FISIP Universitas Lampung sign", ""),
   ]),
   ("hias", "HIAS RASA &amp; IR League", "2024–2025 · HMJ HI", "erbd-2025", [
-    ("hias-rasa-2025-trophy", "HIAS RASA 2025 · first-place trophy", "A committee member handing a first-place trophy to a winner under the HIAS RASA tent at night", ""),
+    ("hias-rasa-2025-trophy", "HIAS RASA 2025 · handing over the first-place trophy", "Raditya, in the white shirt, handing the first-place trophy to the winner under the HIAS RASA tent at night", ""),
     ("hias-rasa-2025-committee", "HIAS RASA 2025 · committee", "HIAS RASA committee group photo under a blue tent at night", ""),
     ("hias-rasa-2025-group", "HIAS RASA 2025", "Committee group photo at night at HIAS RASA", ""),
     ("hias-rasa-2025-poster", "HIAS RASA 2025 · poster, series incl. IR League", "HIAS RASA bazaar and exhibition poster, 4 to 7 December 2025 at Taman Budaya", "poster"),
@@ -55,7 +55,13 @@ GROUPS = [
     ("ir-kareem-2025-venue", "IR Kareem 2025", "Students seated at tables in an open-air hall at night during IR Kareem", ""),
   ]),
   ("erbd24", "External Relations &amp; Business Development", "2023–24 term · HMJ HI", "erbd-2023-2024", [
+    ("ir-bazaar-2024-committee", "IR Bazaar 2024 · committee at the entrance, Ciplaz Lampung", "The IR Bazaar committee celebrating between the two welcome banners at the bazaar entrance at night, with sponsor tents behind", ""),
+    ("ir-bazaar-2024-poster", "IR Bazaar 2024 · poster", "IR Bazaar Feastival poster: 29 May to 2 June at Ciplaz Lampung (Ramayana Rajabasa), open 15.00 to 20.00", "poster"),
+    ("ir-bazaar-2024-media-post", "IR Bazaar 2024 · media partner post, 28 May 2024", "Screenshot of an Instagram post by a verified Lampung media account announcing the IR Bazaar, dated 28 May 2024", "poster"),
     ("ir-bazaar-2024-partners", "IR Bazaar 2024 · sponsors &amp; media partners", "IR Bazaar 2024 sponsor, media partner and supporter logos", "strip"),
+    ("ir-beauty-2024-group", "IR Beauty x Silkygirl 2024 · participants", "Participants of the IR Beauty x Silkygirl beauty class posing with the makeup artist in front of the Silkygirl backdrop", ""),
+    ("ir-beauty-2024-session", "IR Beauty x Silkygirl 2024 · makeup demo", "A makeup artist demonstrating on a model while participants in pink capes follow along", ""),
+    ("ir-beauty-2024-goodie-bags", "IR Beauty x Silkygirl 2024 · goodie bags", "Participants receiving Silkygirl goodie bags from the makeup artist", ""),
     ("pdh-members", "Official uniform (PDH) · as worn", "Four students on campus; three wear the black HMJ HI official uniform (PDH) with blue panels", ""),
     ("pdh-design-mockup", "Official uniform (PDH) · design", "Front and back design of the black HMJ HI official uniform (PDH) with light-blue panels", "poster"),
     ("hi-merch-2024-bundle", "HI-Merch 2024 · bundle", "HI-Merch 2024 bundle promo showing a tote bag, keychains, notebooks and a sticker pack", "poster"),

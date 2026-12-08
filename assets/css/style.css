@@ -692,3 +692,7 @@ html:not(.js) .theme-toggle { display: none; }
   .row-story { display: block !important; }
   .case, .tl-item { break-inside: avoid; }
 }
+
+/* Optional photo inside an index row story */
+.row-figure { max-width: 480px; }
+.row-figure img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); background: var(--photo-bg); }
